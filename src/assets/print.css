@@ -1,0 +1,41 @@
+@media print {
+  body {
+    background: #fff;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .app {
+    display: block;
+  }
+  .preview {
+    padding: 0;
+    background: #fff;
+    display: block;
+  }
+  .preview.mobile-hidden {
+    display: block !important;
+  }
+  .page {
+    width: auto;
+    min-height: auto;
+    padding: 0;
+    box-shadow: none;
+  }
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+  /* Una hoja por bloque: CV en página 1, carta en página 2 */
+  .page {
+    page-break-after: always;
+  }
+  .page:last-child {
+    page-break-after: auto;
+  }
+  /* Evitar cortes feos dentro de un puesto/entrada */
+  .cv-item,
+  .cv-software li {
+    break-inside: avoid;
+  }
+}
