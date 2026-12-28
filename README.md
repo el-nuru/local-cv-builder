@@ -1,27 +1,27 @@
 # CV Builder
 
-Creador de CV local-first (sin web service): edita, adapta y exporta tu CV desde el navegador. Tus datos nunca salen de tu máquina (localStorage); la IA es opcional y se configura con tu propia API key.
+Local-first CV builder (no web service): edit, tailor and export your CV from the browser. Your data never leaves your machine (localStorage); AI features are optional and use your own API key.
 
 ## Stack
 
-Vue 3 + Vite + Pinia. Exportación PDF (pdfmake) y DOCX (docx). Importación de PDF de LinkedIn con pdf.js, 100% local.
+Vue 3 + Vite + Pinia. PDF export (pdfmake) and DOCX export (docx). LinkedIn PDF import with pdf.js, fully local.
 
-## Uso
+## Usage
 
 ```bash
 npm install
 npm run dev
 ```
 
-Abre la URL del dev server y sigue el wizard: Perfil → Experiencia → Educación → Habilidades → Software → Idiomas → Proyectos → Carta de presentación → IA (opcional) → Revisar y descargar.
+Open the dev server URL and follow the wizard: Profile → Work → Education → Skills → Software → Languages → Projects → Cover letter → AI (optional) → Review & download.
 
 ## Features
 
-- Wizard por pasos con CRUD completo y reordenamiento
-- 2 plantillas ATS-safe: Classic y Modern (una columna, parsers-friendly)
+- Step-by-step wizard with full CRUD and reordering
+- 2 ATS-safe templates: Classic and Modern (single-column, parser-friendly)
 - i18n ES / EN / JA
-- Export a PDF y DOCX aplicando la plantilla activa
-- Importación de perfil de LinkedIn desde su PDF
-- ATS check local: pega la oferta y puntúa tu CV contra ella
-- Carta de presentación con borrador automático
-- Adaptación con IA (Kimi, GPT, Claude u Ollama) con tu propia key
+- PDF and DOCX export using the active template
+- LinkedIn profile import from its PDF
+- Local ATS check: paste a job description and score your CV against it
+- Cover letter with automatic draft generator
+- AI tailoring (Kimi, GPT, Claude or Ollama) with your own key
